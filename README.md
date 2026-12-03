@@ -103,7 +103,7 @@ A business website project focused on presenting printing services and business 
 
 ### 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Laihanx&theme=github-dark&hide_border=true)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Laihanx&theme=github-dark&hide_border=true)
 
 ---
 

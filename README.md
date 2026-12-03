@@ -78,22 +78,19 @@ A business website project focused on presenting printing services and business 
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Laihanx&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Laihanx&layout=compact&theme=default&hide_border=true" height="165" />
-</p>
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=Laihanx&show_icons=true&theme=github_dark&hide_border=true](https://github-stats-extended.vercel.app/api?username=Laihanx\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" />   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Laihanx&layout=compact&theme=github_dark&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=Laihanx\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" /> \</p>
 
 ### 🔥 Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Laihanx&theme=default&hide_border=true" width="70%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Laihanx&theme=dark&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=Laihanx\&theme=dark\&hide_border=true\&background=0D1117)" width="70%" />
+\</p>
 
 ### 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Laihanx&theme=github-light&hide_border=true" width="100%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Laihanx&theme=github-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Laihanx\&theme=github-dark\&hide_border=true)" width="100%" alt="GitHub Contribution Activity" />
+\</p>
 
 ---
 
